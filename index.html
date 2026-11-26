@@ -1,632 +1,96 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<!-- saved from url=(0028)https://mayuelala.github.io/ -->
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <link rel="shortcut icon" href="files/sun-logo.png">
-    <meta name="keywords" content="Zebin Han, Han Zebin">
-    <meta name="description" content="Tianxing Chen&#39;s Home">
-    <meta name="google-site-verification" content="yy_3iiS_X6pJdegdwitJMrH0LRLHXwpjrV9RKLXxKjg">
-    <meta name="google-site-verification" content="yy_3iiS_X6pJdegdwitJMrH0LRLHXwpjrV9RKLXxKjg">
-    <link rel="stylesheet" href="./files/jemdoc.css" type="text/css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Zebin Han (韩泽斌), a master's student at Southeast University researching continual learning, robotics, and medical image analysis.">
     <title>Zebin Han (韩泽斌)</title>
-    <style>
-		/* body {
-			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-			font-size: 12px;
-			line-height: 1.6;
-			color: #333;
-		} */
-        table {
-        			border-collapse: collapse;
-        		}
-        
-        		.smaller-image {
-        			width: 20%;
-        		}
-        
-        		.container {
-        			position: relative;
-        			display: inline-block;
-        		}
-        
-        		.image {
-        			display: block;
-        			border-radius: 10px;
-        			max-width: 100%;
-        		}
-        
-        		.video-label {
-        			position: absolute;
-        			top: 5px;
-        			left: 5px;
-        			background-color: #ea3323;
-        			color: white;
-        			padding: 0px 10px;
-        			border-radius: 3px;
-        			font-weight: bold;
-        			box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-        			width: 40px;
-        			height: 20px;
-        			display: flex;
-        			justify-content: center;
-        			align-items: center;
-        			font-size: small;
-        		}
-        
-        		.research-hightlight {
-        			display: grid;
-        			grid-template-columns: repeat(3, 1fr);
-        			/* 5列 */
-        			/* grid-template-rows: repeat(4, 1fr);  */
-        			gap: 10px;
-        			/* 网格项之间的间隙 */
-        		}
-        
-        		.arxiv-label {
-        			position: absolute;
-        			top: 10px;
-        			left: -5px;
-        			background-color: #a624a6;
-        			color: white;
-        			padding: 0px 10px;
-        			border-radius: 3px;
-        			font-weight: bold;
-        			box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-        			width: 40px;
-        			height: 20px;
-        			display: flex;
-        			justify-content: center;
-        			align-items: center;
-        			font-size: x-small;
-        		}
-        
-        		.scroll-wrapper {
-        			width: 100%;
-        			overflow: hidden;
-        			white-space: nowrap;
-        			position: relative;
-        		}
-        
-        		.scroll-content {
-        			display: inline-block;
-        			white-space: nowrap;
-        			animation: scroll-left 40s linear infinite;
-        		}
-        
-        		.scroll-content img,
-        		.scroll-content .container {
-        			display: inline-block;
-        			vertical-align: top;
-        			margin-right: 0px;
-        		}
-        
-        		/* 动画部分 */
-        		@keyframes scroll-left {
-        			0% {
-        				transform: translateX(0%);
-        			}
-        
-        			100% {
-        				transform: translateX(-50%);
-        			}
-        		}
-        
-        		/* 可选：悬停暂停滚动 */
-        		.scroll-wrapper:hover .scroll-content {
-        			animation-play-state: paused;
-        		}
-    </style>
-    <script type="text/javascript" src="./files/jquery-1.12.4.min.js"></script>
-    <meta name="google-site-verification" content="RmRCKoAXAT6rtzTsOTkyvuJiKVINXoP9VDPktJ0Hl3Q" />
-
+    <link rel="stylesheet" href="files/site.css">
 </head>
+<body>
+    <header class="intro">
+        <h1>Zebin Han <span lang="zh-Hans">(韩泽斌)</span></h1>
+        <p class="subtitle">Master’s student · Southeast University</p>
+        <p>I am a master’s student in the Medical Imaging Laboratory at Southeast University, advised by <a href="https://chenyang10.github.io/chengyang/">Prof. Yang Chen</a>. I completed my undergraduate studies at North University of China and spent a year as a research assistant at the Shenyang Institute of Automation, Chinese Academy of Sciences, advised by <a href="https://people.ucas.edu.cn/~hanzhi">Prof. Zhi Han</a> and <a href="https://wangxudongsia.github.io/">Xvdong Wang</a>.</p>
+        <p>My research interests include continual learning, robotic manipulation, vision-and-language navigation, and medical image analysis.</p>
+        <nav aria-label="Profile links" class="links">
+            <a href="https://github.com/ZebinHan04">GitHub</a>
+            <a href="https://scholar.google.com/citations?user=I19OTFIAAAAJ&amp;hl=en">Google Scholar</a>
+        </nav>
+    </header>
 
-<body data-new-gr-c-s-check-loaded="14.1163.0" data-gr-ext-installed>
-    <div id="layout-content" style="margin-top:25px">
-        <a href="https://github.com/zebinhan04" class="github-corner">
-            <svg width="80" height="80" viewBox="0 0 250 250" style="fill: #3f52b5; color:#fff; position: absolute; top: 0; border: 0; right: 0;">
-                <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path>
-                <path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;"
-                class="octo-arm"></path>
-                <path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z"
-                fill="currentColor" class="octo-body"></path>
-            </svg>
-        </a>
-        <style>
-            .github-corner:hover .octo-arm {
-            				animation: octocat-wave 560ms ease-in-out
-            			}
-            
-            			@keyframes octocat-wave {
-            
-            				0%,
-            				100% {
-            					transform: rotate(0)
-            				}
-            
-            				20%,
-            				60% {
-            					transform: rotate(-25deg)
-            				}
-            
-            				40%,
-            				80% {
-            					transform: rotate(10deg)
-            				}
-            			}
-            
-            			@media (max-width:500px) {
-            				.github-corner:hover .octo-arm {
-            					animation: none
-            				}
-            
-            				.github-corner .octo-arm {
-            					animation: octocat-wave 560ms ease-in-out
-            				}
-            			}
-        </style>
-
-        <table>
-            <tbody>
-                <tr>
-                    <td width="720">
-                        <div id="toptitle">
-                            <!-- <h1>Zebin Han (韩泽斌)</h1> -->
-                            <h1></h1>
-                            <!-- <img src="./files/sign.jpg" alt style="height: 60px;">
-                            <img src="./files/institute/hku-mmlab4.png" alt style="height: 60px; margin-left: 10px;">
-                            <img src="./files/institute/lumina-logo.png" alt style="height: 60px;  margin-left: 10px"> -->
-                        </div>
-                        <!-- <h3 style="margin-top: -20px;">🎓 Year-1 PhD Student @ HKU-MMLab</h3>
-                        <h3 style="margin-top: -10px;">🤖 Embodied AI & Robotics Researcher</h3>
-                        <h3 style="margin-top: -10px;">🎙️ Founder of Lumina Embodied AICommunity</h3> -->
-                        <!-- <p style="margin-top: 20px;"> -->
-                            <!-- Computer Science and Technology,
-					<a href="https://csse.szu.edu.cn/" target="_blank">CSSE</a>,<br>
-					<a href="https://en.szu.edu.cn/" target="_blank">Shenzhen University (SZU)</a><br> -->
-
-                            <!-- <br>
-					<p></p> -->
-                            <!-- <a href="mailto:chentianxing2002@gmail.com" target="_blank"><img src="./files/icon/email.png" height="32px" style="margin-bottom:-4px"></a>&nbsp;
-                            <a href="https://scholar.google.com/citations?hl=en&user=pvS8MH8AAAAJ&view_op=list_works&gmla=AOAOcb35IyZHtGmmYcpnDrJFmcsHLBXzjnq0ChbL0CXg4-PjM5UXRspLHuzXI4jgPc077WejF7RSsLUULIZ5ugIxcns6FURGdnTSpPi9JhAeKfhLVXsAIauozmPDdYzcku8VruOeRoapXM7nhkTlaNQ&iaan=Tianxing+Chen"
-                            target="_blank"><img src="./files/icon/google_scholar.png" height="30px" style="margin-bottom:-3px"></a>&nbsp;
-                            <a href="https://github.com/tianxingchen" target="_blank"><img src="./files/icon/github_s.jpg" height="30px" style="margin-bottom:-3px"></a>&nbsp;
-                            <a href="https://twitter.com/MarioChan2002" target="_blank"><img src="./files/icon/X_icon.png" height="30px" style="margin-bottom:-3px"></a>&nbsp;
-                            <a href="./files/my_wechat.png" target="_blank"><img src="./files/icon/wechat.png" height="30px" style="margin-bottom:-3px"></a>&nbsp;
-                            <a href="https://space.bilibili.com/520068753?spm_id_from=333.1007.0.0" target="_blank"><img src="./files/icon/bilibili.png" height="30px" style="margin-bottom:-3px"></a>&nbsp;
-                            <a href="https://www.zhihu.com/people/mario-chen-65" target="_blank"><img src="./files/icon/zhihu.png" height="30px" style="margin-bottom:-3px"></a>&nbsp;
-                            <a href="https://www.xiaohongshu.com/user/profile/618fe930000000001000afe7" target="_blank"><img src="./files/icon/xiaohongshu.png" height="31px" style="margin-bottom:-4px"></a>&nbsp; -->
-                            <!-- <a href="./files/TianxingChen_zh.pdf" target="_blank">[中文简历]</a> -->
-                            <!-- <a href="https://www.xiaohongshu.com/user/profile/618fe930000000001000afe7"><img src="./files/ins.png" height="30px" style="margin-bottom:-4px"></a>&nbsp; -->
-                            <!-- <a href="https://www.xiaohongshu.com/user/profile/618fe930000000001000afe7"><img src="./files/google_scholar_large.png" height="30px" style="margin-bottom:-4px"></a>&nbsp; -->
-                            <!-- <a href="https://drive.google.com/file/d/1PKS9U8kX0m4w7jEmpDMK8S3hFe5x3c0L/view">[Resume]</a>&nbsp;<a href="https://drive.google.com/file/d/1PKS9U8kX0m4w7jEmpDMK8S3hFe5x3c0L/view">[中文简历]</a> -->
-                            <!-- <p></p> -->
-                            <!-- <a href="https://visitorbadge.io/status?path=https%3A%2F%2Ftianxingchen.github.io%2F"><img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Ftianxingchen.github.io%2F&labelColor=%232ccce4&countColor=%230158f9" style="height: 20px;"></a> -->
-                            <!-- <img alt="X (formerly Twitter) Follow" src="https://img.shields.io/twitter/follow/MarioChan2002"> -->
-                            <!-- <img alt="GitHub User's stars" src="https://img.shields.io/github/stars/TianxingChen" style="height: 20px;">
-                            <img alt="GitHub followers" src="https://img.shields.io/github/followers/TianxingChen" style="height: 20px;"> -->
-                    </td>
-                    <td>
-                        <!-- <img src="./files/avatar12.jpg" border="0" width="250"><br> -->
-                        <!-- <img src="./files/avatar/avatar14.jpg" border="0" width="250"> -->
-                        <br>
-                        <!-- <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fchen-tianxing.github.io&count_bg=%2321E0D7&title_bg=%23245DD3&icon=github.svg&icon_color=%23E7E7E7&title=Visits+%28today+%2F+total%29&edge_flat=false"/></a> -->
-                        <!-- <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Ftianxingchen&count_bg=%238710FF&title_bg=%23E140D1&icon=&icon_color=%23E7E7E7&title=Github+Viewers&edge_flat=false"/></a><br>
-				<a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Ftianxingchen&count_bg=%23D5FF10&title_bg=%2340E1AB&icon=&icon_color=%23E7E7E7&title=Google+Scholar+Viewers&edge_flat=false"/></a> -->
-                        <!-- <img src="https://img.shields.io/github/stars/tianxingchen?style=social" alt="GitHub stars"> -->
-                        <!-- <br> -->
-                    </td>
-                </tr>
-                <tr>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <!-- <h2 style="margin-top: -10px;">Biography</h2> -->
-
-
-    <div style="font-size: 15px">   
-        <h1 style="text-align: center;">Zebin Han (韩泽斌)</h1>
-        <p>Hi! I am <b>Zebin Han (Chinese name: 韩泽斌)</b>, a master’s student at the Medical Imaging Laboratory of Southeast University, under the guidance of <a href="https://chenyang10.github.io/chengyang/">Prof. Yang Chen</a>. Prior to this, 
-            I completed my undergraduate studies at North University of China.I also worked for a year as a Research Assistant at the State Key Laboratory of Robotics and Intelligent Systems, Shenyang Institute of Automation, Chinese Academy of Sciences, 
-            under the supervision of <a href="https://people.ucas.edu.cn/~hanzhi">Prof. Zhi Han</a> and <a href="https://wangxudongsia.github.io/">PhD Xvdong Wang</a>.                
-        
-         <p>My research focuses on Embodied AI, including Continual Learning, Robotic Manipulation, Vision-and-Language Navigation, and Medical Image Analysis. Beyond research, I secured second place in the RoboCup National Championship and the ICRA sim2real Challenge, and was awarded the President's Medal of North University of China (the highest undergraduate honor) as the top recipient.
-        </p>
-
-    </div>
-
-    <h2>News</h2>
-    <div style="width: 100%;  background-color: white;">
-        <div class="scroll-wrapper">
-            <div class="scroll-content">
-                <!-- 内容重复两次以实现无缝滚动 -->
-                <!-- 第一次内容 -->
-                <img src="./files/photo/highlight/1.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/2.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/3.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/4.png" style="height: 80px;">
-                <img src="./files/photo/highlight/5.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/6.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/7.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/8.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/9.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/10.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/11.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/12.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/13.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/14.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/15.jpg" style="height: 80px;">
-                <!-- 第二次 -->
-                <img src="./files/photo/highlight/1.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/2.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/3.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/4.png" style="height: 80px;">
-                <img src="./files/photo/highlight/5.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/6.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/7.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/8.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/9.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/10.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/11.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/12.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/13.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/14.jpg" style="height: 80px;">
-                <img src="./files/photo/highlight/15.jpg" style="height: 80px;">
-            </div>
-        </div>
-        <div id="news-container" style="font-size: small;">
-            <ul style="padding-left: 20px; margin: 0;">
-                <li>
-                [07/2026] 🎉 We provide a comprehensive survey for Vision-and-Language Navigation:"<a href="https://www.nuc.edu.cn/info/1013/43893.htm">From Instruction Following to Cognitive Navigation: A Survey on the Evolution of Vision-and-Language Navigation.</a>"
-                </li>
-
-                <li>
-                [11/2025] 🎉 Received "<a href="https://www.nuc.edu.cn/info/1013/44303.htm">President's Medal</a>" (ranking 1st),  <i style="color: red; display: inline;"><b>CNY 100,00</b></i> !
-                </li>
-
-                <li>
-                [11/2025] 🎉 Received "<a href="https://www.nuc.edu.cn/info/1013/43893.htm">Open Atom Outstanding University Developer Award(开放原子优秀高校开发者奖)</a>" !
-                </li>
-
-                <li>
-                [11/2025] 🎉 2 Papers (SeqWalker, SkillsCrafter) are accepted to<b>AAAI 2026</b> !, which is my first paper 🌹
-                </li>
-
-                <li>
-                [09/2025] 🎉 National Scholarship (06/2026 Selected for the National Scholarship Outstanding Representative List) 
-                </li>
-
-                <li>
-                [07/2025] 🎉 Won the Second Prize at the 2025 Tsinghua University Embodied Intelligence Challenge !
-                </li>
-
-                <li>
-                [07/2025] 🎉 Won the First Prize at the 2025 ICRA sim2real Challenge!
-                </li>
-            </ul>
-            </div>
-
-            <!-- <div style="margin-top: 5px; margin-bottom: 0px;">
-            <button
-                id="news-toggle-btn"
-                type="button"
-                style="cursor: pointer; border: none; background: none; padding: 0; color: #0070f3; font-size: 12px;"
-            >
-                Show more ▾
-            </button>
-            </div> -->
-
-            <script>
-            (function () {
-                var container = document.getElementById('news-container');
-                var btn = document.getElementById('news-toggle-btn');
-                var lis = container.querySelectorAll('li');
-                var expanded = false;
-
-                btn.addEventListener('click', function () {
-                expanded = !expanded;
-                for (var i = 5; i < lis.length; i++) {
-                    lis[i].style.display = expanded ? 'list-item' : 'none';
-                }
-                btn.textContent = expanded ? 'Show less ▴' : 'Show more ▾';
-                });
-            })();
-            </script>
-
-    </div>
-
-
-    <h2>Education</h2>
-    <div style="height: 10px"></div>
-    <table id="tbPublications" width="100%">
-        <tbody>
-            <tr>
-                <td width="320">
-                    <img src="./files/institute/seu.png" width="260px" style="margin-left: 20px">
-                </td>
-                <td>
-                    <p><b>Southeast University(SEU)</b>
-                        <br><a href="https://cs.seu.edu.cn/">School of Computer Science and Engineering</a></b></p>
-                    <div style="font-size: 12px">Master Student, supervised by Prof. <a href="https://chenyang10.github.io/chengyang/">Yang Chen</a>.</div>
-                    <div style="font-size: 12px">Oct. 2026 - Jun. 2029 (expected)</div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-    <table id="tbPublications" width="100%" style="margin-top: 20px">
-        <tbody>
-            <tr>
-                <td width="320">
-                    <img src="./files/institute/zbdx.png" width="260px" style="margin-left: 20px">
-                </td>
-                <td>
-                    <p><b>North University of China (NUC)</b>
-                        <br><a href="https://cst.nuc.edu.cn/">School of Computer Science and Engineering</a></b></p>
-                    <div style="font-size: 12px">Undergraduate Student, supervised by Prof. <a href="https://people.ucas.edu.cn/~hanzhi">Zhi Han</a>.</div>
-                    <div style="font-size: 12px"><i>GPA 90.2 / 100, President's Medal (top 1)</i></div>
-                    <div style="font-size: 12px">Sep. 2022 - Jul. 2026</div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-
-    <!-- <h2>My Blog</h2>
-	<p  style="font-size: 15px">Welcome to my blog, where you can explore my thoughts. <a href="./blog/index.html">[Tianxing's Blog]</a>.</p> -->
-
-    <!-- <h2>Lumina Research Group <i style="color: red;"><b>[News!]</b></i></h2>
-	<p  style="font-size: 15px">We are organizing the <a href="./Lumina-Group/index.html">Lumina Research Group</a>, focusing on Simulation (Data Generator, Benchmark),  Manipulation (VLA, Dexterous Manipulation, Bimanual Manipulation, Reinforcement Learning, Real-World Data Collection). We are also closely collaborating with HKU, UC Berkeley, THU, PKU, SJTU, NJU, and HKUST, among others. If you are interested in joining us as an intern or research collaborator, please contact me at [<a href="mailto:chentianxing2002@gmail.com">Email</a>] and include your CV.</p>
-
-	<p style="font-size: 15px">我们正在组建<a href="./Lumina-Group/index.html">Lumina Research Group</a>，研究方向涵盖仿真（数据生成、基准测试）与机器人操作（视觉语言动作模型、灵巧手操作、双臂操作、强化学习、真机数采）等领域。我们与香港大学、加州大学伯克利分校、清华大学、北京大学、上海交通大学、南京大学、香港科技大学等机构保持紧密合作。如果你有兴趣以<b>实习生</b>或<b>合作研究者</b>的身份加入我们，欢迎通过 [<a href="mailto:chentianxing2002@gmail.com">邮件</a>] 联系我，并附上你的简历（CV）！</p>
- -->
-
-    <!-- <h2>Research Experience</h2>
-    <div style="height: 10px"></div>
-    <table id="tbPublications" width="100%">
-        <tbody>
-            <tr>
-                <td width="360">
-                    <img src="./files/institute/ByteDance_seed.png" width="300px" style="margin-left: 20px">
-                </td>
-                <td>
-                    <b><a href="https://seed.bytedance.com/en/seed-edge">Edge Team</a>, Seed, ByteDance</b>
-                    <br><p style="font-size: 12px;"><b>[Currently] Research Intern</a></b>,  VLA pretraining and Simulation</p>
-                </td>
-            </tr>
-        </tbody>
-    </table> -->
-    
-    <!-- <table id="tbPublications" width="100%">
-        <tbody>
-            <tr>
-                <td width="360">
-                    <img src="./files/institute/shlab_long.webp" width="300px" style="margin-left: 20px">
-                </td>
-                <td>
-                    <b><a href="https://www.shlab.org.cn/">Em</a>, Seed, Shanghaiai</b>
-                    <br><p style="font-size: 12px;"><b>[Currently] Research Intern</a></b>,  VLA pretraining and Simulation</p>
-                </td>
-            </tr>
-        </tbody>
-    </table> -->
-
-    <h2> Publications | <a
-								href="https://scholar.google.com/citations?user=I19OTFIAAAAJ&hl=en"
-								target="_blank">[My Google Scholar]</a></h2>
-
-    <table id="tbPublications" width="100%" cellspacing='0'>
-        <tbody>
-            <!--########################-->
-            <tr style="width: 100%;">
-                <td width="200px" style="padding-top: 10px; padding-bottom: 10px">
-                    <div class="container">
-                        <img src="./files/work/LISAVLA.png" width="180px" style="box-shadow: 4px 4px 4px #888888;  margin-left: 10px; margin-right: 10px;">
-                        <!-- <div class="arxiv-label" style="margin-left: 10px; width: 80px;">Under Review</div> -->
-                    </div>
-                </td>
-                <td style="padding: 10px">
-                    <!-- <div style="height: 10px"></div> -->
-                    <b style="font-size: 15px; color: #054095;">Continual Vision-Language Action Learning in Robotic Manipulation</b>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px">Jiahua Dong<sup>*</sup>, Xvdong Wang<sup>*</sup>, Zebin Han, Wenqi Liang, Duzhen Zhang, Meng Cao, Nicu Sebe, Ivan Laptev, Zhi Han<sup>†</sup>, Fahad Shahbaz Khan, Salman Khan</div>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px">CVPR2026(Poster)</div>
-                    <div style="height: 5px;"></div>
-                    <!-- <div style="font-size: 12px"><a href="https://arxiv.org/abs/2601.04699v1" target="_blank">Paper</a> / 
-                        <a href="https://github.com/SeqWalker/SeqWalker-code" target="_blank">Code</a>
-                    </div> -->
-                </td>
-            </tr>
-        </tbody>
-    </table>
-
-
-    <table id="tbPublications" width="100%" cellspacing='0'>
-        <tbody>
-            <!--########################-->
-            <tr style="width: 100%;">
-                <td width="200px" style="padding-top: 10px; padding-bottom: 10px">
-                    <div class="container">
-                        <img src="./files/work/seqwalker.png" width="180px" style="box-shadow: 4px 4px 4px #888888;  margin-left: 10px; margin-right: 10px;">
-                        <!-- <div class="arxiv-label" style="margin-left: 10px; width: 80px;">Under Review</div> -->
-                    </div>
-                </td>
-                <td style="padding: 10px">
-                    <!-- <div style="height: 10px"></div> -->
-                    <b style="font-size: 15px; color: #054095;">SeqWalker: Sequential-Horizon Vision-and-Language Navigation with Hierarchical Planning</b>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px">Zebin Han, Xvdong Wang<sup>†</sup>, Baichen Liu, Qi Lyu, Zhenduo Shang, Jiahua Dong, Lianqing Liu, Zhi Han</div>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px">AAAI2026(Poster)</div>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px"><a href="https://arxiv.org/abs/2601.04699v1" target="_blank">Paper</a> / 
-                        <a href="https://github.com/SeqWalker/SeqWalker-code" target="_blank">Code</a>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-
-    <table id="tbPublications" width="100%" cellspacing='0'>
-        <tbody>
-            <!--########################-->
-            <tr style="width: 100%;">
-                <td width="200px" style="padding-top: 10px; padding-bottom: 10px">
-                    <div class="container">
-                        <img src="./files/work/skillscrafter.png" width="180px" style="box-shadow: 4px 4px 4px #888888;  margin-left: 10px; margin-right: 10px;">
-                        <!-- <div class="arxiv-label" style="margin-left: 10px; width: 80px;">Under Review</div> -->
-                    </div>
-                </td>
-                <td style="padding: 10px">
-                    <!-- <div style="height: 10px"></div> -->
-                    <b style="font-size: 15px; color: #054095;">Lifelong Language-Conditioned Robotic Manipulation Learning</b>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px">Xvdong Wang<sup>*</sup>, Zebin Han<sup>*</sup>, Zhiyu Liu, Gan Li, Jiahua Dong, Baichen Liu, Zhi Han<sup>†</sup></div>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px">AAAI2026(Poster)</div>
-                    <div style="height: 5px;"></div>
-                    <div style="font-size: 12px"><a href="https://arxiv.org/abs/2603.05160" target="_blank">Paper</a> /
-                        <a href="https://github.com/skillscrafter-lifelong/code" target="_blank">Code</a>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-
-    <i style="font-size: 12px"><b>*</b> Equal contribution. <b>†</b> Corresponding author.</i>
-
-    <h2>Honors & Academic Awards</h2>
-    <div class="scroll-wrapper">
-        <div class="scroll-content" style="font-size: 15px;">
-            <!-- 内容重复两次以实现无缝滚动 -->
-            <!-- 第一次内容 -->
-            <img src="./files/award/互联网加校一（2）.jpg" style="height: 100px;">
-            <img src="./files/award/华五国二.jpg" style="height: 100px;">
-            <img src="./files/award/计设国一.jpg" style="height: 100px;">
-            <img src="./files/award/刘鼎杯.jpg" style="height: 100px;">
-            <img src="./files/award/软著4.png" style="height: 100px;">
-            <img src="./files/award/清华大学挑战赛.png" style="height: 100px;">
-            <img src="./files/award/2023计设省一.jpg" style="height: 100px;">
-            <img src="./files/award/互联网加.jpg" style="height: 100px;">
-            <img src="./files/award/2024计设省二.jpg" style="height: 100px;">
-            <img src="./files/award/robocup.jpg" style="height: 100px;">
-            <img src="./files/award/筑梦1.png" style="height: 100px;">
-            <img src="./files/award/软著3.png" style="height: 100px;">
-            <img src="./files/award/计设2.jpg" style="height: 100px;">
-            <img src="./files/award/创新创业奖学金.jpg" style="height: 100px;">
-            <img src="./files/award/筑梦.jpg" style="height: 100px;">
-            <img src="./files/award/互联网加校一.jpg" style="height: 100px;">
-            <img src="./files/award/软著.png" style="height: 100px;">
-            <img src="./files/award/综测1.png" style="height: 100px;">
-            <img src="./files/award/青春故事.jpg" style="height: 100px;">
-            <img src="./files/award/志愿者.jpg" style="height: 100px;">
-            <img src="./files/award/计设1.jpg" style="height: 100px;">
-            <img src="./files/award/软著2.png" style="height: 100px;">
-            <!-- 第二次内容 -->
-            <img src="./files/award/互联网加校一（2）.jpg" style="height: 100px;">
-            <img src="./files/award/华五国二.jpg" style="height: 100px;">
-            <img src="./files/award/计设国一.jpg" style="height: 100px;">
-            <img src="./files/award/刘鼎杯.jpg" style="height: 100px;">
-            <img src="./files/award/软著4.png" style="height: 100px;">
-            <img src="./files/award/清华大学挑战赛.png" style="height: 100px;">
-            <img src="./files/award/2023计设省一.jpg" style="height: 100px;">
-            <img src="./files/award/互联网加.jpg" style="height: 100px;">
-            <img src="./files/award/2024计设省二.jpg" style="height: 100px;">
-            <img src="./files/award/robocup.jpg" style="height: 100px;">
-            <img src="./files/award/筑梦1.png" style="height: 100px;">
-            <img src="./files/award/软著3.png" style="height: 100px;">
-            <img src="./files/award/计设2.jpg" style="height: 100px;">
-            <img src="./files/award/创新创业奖学金.jpg" style="height: 100px;">
-            <img src="./files/award/筑梦.jpg" style="height: 100px;">
-            <img src="./files/award/互联网加校一.jpg" style="height: 100px;">
-            <img src="./files/award/软著.png" style="height: 100px;">
-            <img src="./files/award/综测1.png" style="height: 100px;">
-            <img src="./files/award/青春故事.jpg" style="height: 100px;">
-            <img src="./files/award/志愿者.jpg" style="height: 100px;">
-            <img src="./files/award/计设1.jpg" style="height: 100px;">
-            <img src="./files/award/软著2.png" style="height: 100px;">
-
-        </div>
-    </div>
-
-	<!-- <div style="text-align: center; position: relative; margin-bottom: 40px; margin-top: 20px;">
-        <span style="position: absolute; top: 50%; left: 0; right: 0; transform: translateY(-50%); background-color: rgba(128, 128, 128, 0.3); padding: 0 10px;">
-									<b>Selected</b></span>
-    </div>
-
-	<ul style="overflow: auto; font-size: 15px;">
-
-            <li> [2025] NeurIPS 2025 MARS Challenge Control Track Champion</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2025] IEEE IROS 2025 RoDGE Workshop Best Poster Award</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2025] IEEE IROS 2025 AgiBot World Challenge Manipulation Track Third Runner-up</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2025] IEEE IROS 2025 RoMaDo Workshop Best Poster Award</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2025] IEEE IROS 2025 AIR4S Workshop Best Poster Award</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2025] ChinaSI 2025 OutStanding Poster Award (rk 1/61)</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2024] ECCV 2024 MAAS Workshop Best Paper Award</li>
-			<div style="margin-top: -5px;"></div>
-			<li> [2024] Excellent Star of Shenzhen University, Nominated (2023-2024)</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2023] CCF Elite Collegiate Award (Awarded by China Computer Federation, top 99 nationwide)</li>
-			<div style="margin-top: -5px;"></div>
-            <li> [2023] Excellent Star of Shenzhen University (2022-2023, highest honor for undergraduate students at SZU, top 0.0067%)</li>
-	</ul> -->
-
-
-    <!-- <h2>Friends</h2>
-<a href="https://www.jhshen.cn/">Junhao Shen (SJTU PhD)</a>, <a href="https://c7w.tech/about/">Huanang Gao (Tsinghua PhD)</a>, <a href="https://metaphysicist0.github.io/">Tianliang Yao (CUHK PhD)</a>. -->
-
-    <div style="margin: -20pt;"></div>
-    <div id="footer">
-        <div id="footer-text"></div>
-    </div>
-    <p>
-        <center>
-            <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-            <!-- <span id="busuanzi_container_site_pv"><span id="busuanzi_value_site_pv" style="color: red;"></span> Total Pageviews, since Apr.2024</center></p> -->
-            <a style="color: black; font-size: small;"><i>Latest updated in Mar.
-												2026</i></a>
-            <p></p>
-            <center> © Zebin Han</center>
-            <p></p>
-        </center>
-
-        <div class="jvectormap-tip"></div>
-        <grammarly-desktop-integration data-grammarly-shadow-root="true">
-            <template shadowrootmode="open">
-                <style>
-                    div.grammarly-desktop-integration {
-                    				position: absolute;
-                    				width: 1px;
-                    				height: 1px;
-                    				padding: 0;
-                    				margin: -1px;
-                    				overflow: hidden;
-                    				clip: rect(0, 0, 0, 0);
-                    				white-space: nowrap;
-                    				border: 0;
-                    				-moz-user-select: none;
-                    				-webkit-user-select: none;
-                    				-ms-user-select: none;
-                    				user-select: none;
-                    			}
-                    
-                    			div.grammarly-desktop-integration:before {
-                    				content: attr(data-content);
-                    			}
-                </style>
-                <div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}">
+    <main>
+        <section aria-labelledby="publications">
+            <h2 id="publications">Publications</h2>
+            <article class="publication">
+                <img src="files/work/LISAVLA.png" alt="Overview of the continual vision-language-action learning method" decoding="async">
+                <div>
+                    <h3>Continual Vision-Language Action Learning in Robotic Manipulation</h3>
+                    <p>Jiahua Dong<sup>*</sup>, Xvdong Wang<sup>*</sup>, <strong>Zebin Han</strong>, Wenqi Liang, Duzhen Zhang, Meng Cao, Nicu Sebe, Ivan Laptev, Zhi Han<sup>†</sup>, Fahad Shahbaz Khan, Salman Khan</p>
+                    <p class="muted">CVPR 2026 · Poster</p>
                 </div>
-            </template>
-        </grammarly-desktop-integration>
-</body>
+            </article>
+            <article class="publication">
+                <img src="files/work/seqwalker.png" alt="Overview of the SeqWalker navigation method" decoding="async">
+                <div>
+                    <h3>SeqWalker: Sequential-Horizon Vision-and-Language Navigation with Hierarchical Planning</h3>
+                    <p><strong>Zebin Han</strong>, Xvdong Wang<sup>†</sup>, Baichen Liu, Qi Lyu, Zhenduo Shang, Jiahua Dong, Lianqing Liu, Zhi Han</p>
+                    <p class="muted">AAAI 2026 · Poster</p>
+                    <p class="links"><a href="https://arxiv.org/abs/2601.04699v1" aria-label="SeqWalker paper">Paper</a> <a href="https://github.com/SeqWalker/SeqWalker-code" aria-label="SeqWalker code">Code</a></p>
+                </div>
+            </article>
+            <article class="publication">
+                <img src="files/work/skillscrafter.png" alt="Overview of the SkillsCrafter robotic manipulation method" decoding="async">
+                <div>
+                    <h3>Lifelong Language-Conditioned Robotic Manipulation Learning</h3>
+                    <p>Xvdong Wang<sup>*</sup>, <strong>Zebin Han</strong><sup>*</sup>, Zhiyu Liu, Gan Li, Jiahua Dong, Baichen Liu, Zhi Han<sup>†</sup></p>
+                    <p class="muted">AAAI 2026 · Poster</p>
+                    <p class="links"><a href="https://arxiv.org/abs/2603.05160" aria-label="SkillsCrafter paper">Paper</a> <a href="https://github.com/skillscrafter-lifelong/code" aria-label="SkillsCrafter code">Code</a></p>
+                </div>
+            </article>
+            <p class="muted note"><b>*</b> Equal contribution. <b>†</b> Corresponding author.</p>
+        </section>
 
+        <section aria-labelledby="education">
+            <h2 id="education">Education</h2>
+            <article class="education">
+                <img src="files/institute/seu.png" alt="" loading="lazy" decoding="async">
+                <div>
+                    <h3>Southeast University</h3>
+                    <p>Master’s student · <a href="https://cs.seu.edu.cn/">School of Computer Science and Engineering</a></p>
+                    <p class="muted">Oct 2026 – Jun 2029 (expected)</p>
+                </div>
+            </article>
+            <article class="education">
+                <img src="files/institute/zbdx.png" alt="" loading="lazy" decoding="async">
+                <div>
+                    <h3>North University of China</h3>
+                    <p>Undergraduate studies · <a href="https://cst.nuc.edu.cn/">School of Computer Science and Engineering</a></p>
+                    <p class="muted">Sep 2022 – Jul 2026</p>
+                </div>
+            </article>
+        </section>
+
+        <section aria-labelledby="news">
+            <h2 id="news">News</h2>
+            <ul class="updates">
+                <li><time datetime="2026-07">Jul 2026</time> — We presented a survey, <cite>From Instruction Following to Cognitive Navigation: A Survey on the Evolution of Vision-and-Language Navigation</cite>.</li>
+                <li><time datetime="2025-11">Nov 2025</time> — SeqWalker and SkillsCrafter were accepted to AAAI 2026.</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="honors">
+            <h2 id="honors">Selected Honors</h2>
+            <ul class="updates">
+                <li>President’s Medal, North University of China (ranked first), 2025</li>
+                <li>Open Atom Outstanding University Developer Award, 2025</li>
+                <li>National Scholarship, 2025; selected for the Outstanding Representative List, 2026</li>
+                <li>Second Prize, Tsinghua University Embodied Intelligence Challenge, 2025</li>
+                <li>Second Place, RoboCup National Championship</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>© Zebin Han</footer>
+</body>
 </html>
